@@ -219,3 +219,4 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 module-6/deployment/docker-compose.yml
+echo -e "\n.langgraph_api/\n*.db-shm\n*.db-wal\n*.db" >> .gitignore
